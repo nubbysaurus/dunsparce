@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import styles from '../../../styles/Home.module.css';
+import Link from "next/link";
+import styles from "@/styles/Home.module.css";
 
 import {
   Box,
@@ -9,7 +9,7 @@ import {
 } from "@chakra-ui/react";
 
 // TODO(nubby): Add this in dedicated layout.
-import Banner from "../../../components/Banner";
+import Banner from "@/components/Banner";
 
 export default function Home() {
   var bassAmpDesc = "Bass amp and DJ controller mods for better performances.";

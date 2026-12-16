@@ -9,7 +9,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import NextLink from 'next/link';
 
-import ravenPic from "../public/images/raven_icon.png";
+import ravenPic from "../../public/images/raven_icon.png";
 
 import {
   Box,

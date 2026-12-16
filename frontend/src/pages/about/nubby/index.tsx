@@ -24,7 +24,7 @@ function Home() {
       <Banner pageName="About Jake" />
       <main>
         <h1 className={styles.title}>
-          Jake ("nubby") Lee
+          Jake "nubby" Lee
         </h1>
         <p className={styles.description}>
           GitHub: <a className={styles.link} href="https://github.com/nubbysaurus">nubbysaurus</a>

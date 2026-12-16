@@ -15,10 +15,7 @@
     "jsx": "react-jsx",
     "incremental": true,
     "paths": {
-      "@/*": ["./src/*"],
-      "@public/*": ["./src/public/*"],
-      "@styles/*": ["./src/styles/*"]
-      "@components/*": ["./src/components/*"]
+      "@/*": ["./src/*"]
     }
   },
   "include": [

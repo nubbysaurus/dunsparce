@@ -11,7 +11,7 @@ import {
   Text
 } from "@chakra-ui/react";
 
-import Banner from "@components/Banner";
+import Banner from "../../components/Banner";
 
 
 function Home() {
@@ -29,9 +29,9 @@ function Home() {
         <p className={styles.description}>
           LinkedIn: <a className={styles.link} href="https://www.linkedin.com/in/jake-lee-23875162/">Jake (nubby) Lee</a>
         </p>
-        <p>
-          Thesis: <a className={styles.link} href={"/about/nubby/greenthumb"}>GreenThumb</a>
-        </p>
+        <div>
+          PLACEHOLDER FOR THESIS.
+        </div>
         <div>
           PLACEHOLDER FOR RESUME.
         </div>

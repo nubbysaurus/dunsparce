@@ -67,8 +67,6 @@ function Banner({
           </GridItem>
           <GridItem area={"title"} paddingLeft="4" fontStyle="inherit">
             <Heading
-              alt="{pageName}"
-              cursor="pointer"
               size="2xl"
               fontFamily="inherit"
             >

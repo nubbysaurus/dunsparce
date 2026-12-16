@@ -16,7 +16,7 @@ function Home() {
   // Begin query for backend info.
   return (
     <div className={styles.body}>
-      <Banner pageName="About Jake" />
+      <Banner pageName="Members" />
       <main>
         <h1 className={styles.title}>
           Members List

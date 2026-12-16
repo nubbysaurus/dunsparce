@@ -1,5 +1,5 @@
 import Link from "next/link";
-import styles from "/styles/Home.module.css";
+import styles from "@/styles/Home.module.css";
 
 import {
   Box,
@@ -8,8 +8,8 @@ import {
   Text
 } from "@chakra-ui/react";
 
-import Banner from "/components/Banner";
-import GridButton from "/components/Buttons/GridButton";
+import Banner from "@/components/Banner";
+import GridButton from "@/components/Buttons/GridButton";
 
 export default function Home() {
   var bassAmpDesc = "Bass amp and DJ controller mods for better performances.";

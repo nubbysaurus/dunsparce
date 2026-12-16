@@ -19,20 +19,15 @@ function Home() {
       <Banner pageName="About Jake" />
       <main>
         <h1 className={styles.title}>
-          Jake ("nubby") Lee
+          Members List
         </h1>
-        <p className={styles.description}>
-          GitHub: <a className={styles.link} href="https://github.com/nubbysaurus">nubbysaurus</a>
-        </p>
-        <p className={styles.description}>
-          LinkedIn: <a className={styles.link} href="https://www.linkedin.com/in/jake-lee-23875162/">Jake (nubby) Lee</a>
-        </p>
-        <div>
-          PLACEHOLDER FOR THESIS.
-        </div>
-        <div>
-          PLACEHOLDER FOR RESUME.
-        </div>
+        <ul>
+          <li>
+            <p className={styles.description}>
+              <a className={styles.link} href="./about/nubby">Jake "nubby" Lee</a>
+            </p>
+          </li>
+        </ul>
       </main>
 
       <footer className={styles.footer}>

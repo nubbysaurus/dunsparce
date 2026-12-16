@@ -12,6 +12,11 @@ import {
 import Banner from "@/components/Banner";
 
 
+/**
+ * Home()
+ *
+ * TODO:  Better integrate PDF viewers.
+ */
 function Home() {
   // Begin query for backend info.
   return (

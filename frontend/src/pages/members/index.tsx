@@ -24,7 +24,7 @@ function Home() {
         <ul>
           <li>
             <p className={styles.description}>
-              <a className={styles.link} href="./about/nubby">Jake "nubby" Lee</a>
+              <a className={styles.link} href="./members/nubby">Jake "nubby" Lee</a>
             </p>
           </li>
         </ul>

@@ -36,7 +36,7 @@ function Home() {
           Thesis: <a className={styles.link} href="/assets/thesis-greenthumb.pdf">GreenThumb</a>
         </p>
         <p className={styles.description}>
-          <a className={styles.link} href="/assets/resume-jakelee.pdf">Resume</a>
+          Experience: <a className={styles.link} href="/assets/cv-jakelee.pdf">Resume</a>
         </p>
       </main>
 

@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import styles from '../../../styles/Home.module.css';
+import Link from "next/link";
+import styles from "/styles/Home.module.css";
 
 import {
   Box,
@@ -8,7 +8,7 @@ import {
   Text
 } from "@chakra-ui/react";
 
-import Banner from "../../../components/Banner";
+import Banner from "/components/Banner";
 
 export default function Home() {
   //const dateTime = new Date();

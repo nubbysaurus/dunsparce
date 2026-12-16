@@ -1,8 +1,6 @@
-import Link from 'next/link';
-import { Suspense, useState } from 'react';
-import styles from '../../styles/Home.module.css';
-//import greenThumbPDF from "../../public/GreenThumb.pdf";
-//import resumePDF from "../../public/Resume.pdf";
+import Link from "next/link";
+import { Suspense, useState } from "react";
+import styles from "@/styles/Home.module.css";
 
 import {
   Box,
@@ -11,7 +9,7 @@ import {
   Text
 } from "@chakra-ui/react";
 
-import Banner from "../../components/Banner";
+import Banner from "@/components/Banner";
 
 
 function Home() {

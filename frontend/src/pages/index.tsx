@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import styles from '../styles/Home.module.css';
+import styles from '@/styles/Home.module.css';
 
 import {
   Box,
@@ -9,8 +9,8 @@ import {
 } from "@chakra-ui/react";
 
 // TODO(nubby): Add this in dedicated layout.
-import Banner from "@components/Banner";
-import GridButton from "@components/Buttons/GridButton";
+import Banner from "@/components/Banner";
+import GridButton from "@/components/Buttons/GridButton";
 
 
 export default function Home() {

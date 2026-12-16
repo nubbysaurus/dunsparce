@@ -1,8 +1,6 @@
 import Link from 'next/link';
 import { Suspense, useState } from 'react';
-import styles from '@styles/Home.module.css';
-//import greenThumbPDF from "../../public/GreenThumb.pdf";
-//import resumePDF from "../../public/Resume.pdf";
+import styles from '@/styles/Home.module.css';
 
 import {
   Box,
@@ -29,12 +27,12 @@ function Home() {
         <p className={styles.description}>
           LinkedIn: <a className={styles.link} href="https://www.linkedin.com/in/jake-lee-23875162/">Jake (nubby) Lee</a>
         </p>
-        <p>
-          Thesis: <Link href={"/GreenThumb.pdf"}>GreenThumb</Link>
+        <p className={styles.description}>
+          Thesis: <a className={styles.link} href="/assets/thesis-greenthumb.pdf">GreenThumb</a>
         </p>
-        <div>
-          PLACEHOLDER FOR RESUME.
-        </div>
+        <p className={styles.description}>
+          <a className={styles.link} href="/assets/resume-jakelee.pdf">Resume</a>
+        </p>
       </main>
 
       <footer className={styles.footer}>

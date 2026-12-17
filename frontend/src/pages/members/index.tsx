@@ -16,7 +16,7 @@ function Home() {
   // Begin query for backend info.
   return (
     <div className={styles.body}>
-      <Banner pageName="About Jake" />
+      <Banner pageName="Members" />
       <main>
         <h1 className={styles.title}>
           Members List
@@ -24,7 +24,7 @@ function Home() {
         <ul>
           <li>
             <p className={styles.description}>
-              <a className={styles.link} href="./about/nubby">Jake "nubby" Lee</a>
+              <a className={styles.link} href="./members/nubby">Jake "nubby" Lee</a>
             </p>
           </li>
         </ul>

@@ -1,8 +1,17 @@
-# dunsparse/frontend - CHANGELOG
+# dunsparce/frontend - CHANGELOG
 
-All notable changes to the dunsparse website project's frontend.
+All notable changes to the dunsparce website project's frontend.
 
-## [Unreleased]
+## [Released]
+
+## [1.0.0] - 16 Dec 2026
+
+### Added
+
+- Project descriptions.
+- Routes for members.
+- Information for nubby, including thesis and CV.
+- API endpoint.
 
 ## [0.1.3] - 19 Nov 2026
 

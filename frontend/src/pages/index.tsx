@@ -33,7 +33,7 @@ export default function Home() {
           Also, we sell coffee.
         </p>
         <p className={styles.description}>
-          For more information on Jake's background and experience, visit <a className={styles.link} href="/about/nubby">this link</a>.
+          For more information on Jake's background and experience, visit <a className={styles.link} href="/members/nubby">this link</a>.
         </p>
 
         <h1 className={styles.title}>
